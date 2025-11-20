@@ -17,7 +17,6 @@ public class TrieTree {
         }
     }
 
-
     public boolean isPrefix(String prefix) {
         TrieNode node = root;
         for (Character c : prefix.toCharArray()) {
